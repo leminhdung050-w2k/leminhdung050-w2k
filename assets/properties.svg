@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 308" role="img" aria-label="Bảng thuộc tính giới thiệu Ho47h4nh" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19">
+  <rect x=".5" y=".5" width="639" height="307" rx="8" fill="#00338d"/>
+  <text x="18" y="29" fill="#f2f3f3" font-weight="600">Properties</text>
+  <rect x="2" y="44" width="636" height="200" fill="#f2f3f3"/>
+  <rect x="2" y="164" width="190" height="40" fill="#c60c30"/>
+  <path d="M2 84h636M2 124h636M2 164h636M2 204h636M192 44v200" stroke="#00338d" stroke-opacity=".3"/>
+  <g fill="#00338d">
+    <text x="18" y="71">(Name)</text><text fill="#002244" x="208" y="71" font-weight="600">Ho47h4nh</text>
+    <text x="18" y="111">School</text>
+    <text x="18" y="151">Major</text><text fill="#002244" x="208" y="151" font-weight="600">Quản trị và An ninh mạng</text>
+    <text x="18" y="191" fill="#f2f3f3">Learning</text><text fill="#002244" x="208" y="191" font-weight="600">C#, WinForms, ADO.NET, MySQL</text>
+    <text x="18" y="231">Enabled</text><text fill="#002244" x="208" y="231" font-weight="600">True</text>
+  </g>
+  <text x="18" y="268" fill="#f2f3f3" font-weight="600" font-size="17">Learning</text>
+  <text x="18" y="292" fill="#f2f3f3" font-size="17">Những thứ mình đang học và dùng trong đồ án.</text>
+</svg>

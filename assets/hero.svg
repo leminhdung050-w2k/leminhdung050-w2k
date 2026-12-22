@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" role="img" aria-label="Ho47h4nh, lập trình C# và .NET" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+  <style>
+    /* Kết thúc đúng vị trí gốc: nơi không chạy animation vẫn hiển thị đủ. */
+    .label { animation: drop 1.6s cubic-bezier(.2,.8,.2,1) both }
+    .snap { opacity: 0; animation: snap 2.2s .5s ease-out }
+    .caret { animation: blink 1.1s steps(1) infinite }
+    @keyframes drop { from { transform: translate(90px, 46px) } }
+    @keyframes snap { 30%, 60% { opacity: 1 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .label, .snap, .caret { animation: none } }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#00338d" fill-opacity=".22"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="339" rx="12" fill="#00338d"/>
+  <path d="M24 12h226v32H24z" fill="#c60c30"/>
+  <text x="40" y="34" font-size="17" font-weight="600" fill="#f2f3f3">Ho47h4nh.cs [Design]</text>
+  <path d="M0 44h840" stroke="#c60c30" stroke-width="2"/>
+
+  <!-- form -->
+  <rect x="40" y="68" width="760" height="244" fill="#f2f3f3"/>
+  <rect x="40" y="110" width="760" height="202" fill="url(#dots)"/>
+  <path d="M40 110h760" stroke="#00338d" stroke-width="1.5"/>
+  <text x="58" y="96" font-size="18" fill="#00338d">Xin chào, mình là</text>
+  <path d="M682 90h14M724 83h13v13h-13zM765 83l13 13m0-13l-13 13" fill="none" stroke="#00338d" stroke-width="1.5"/>
+
+  <path class="snap" d="M70 110v202" stroke="#c60c30" stroke-width="1.5"/>
+  <g class="label">
+    <rect x="70" y="138" width="600" height="92" fill="none" stroke="#c60c30" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="82" y="208" font-size="72" font-weight="800" fill="#00338d" textLength="576" lengthAdjust="spacingAndGlyphs">Ho47h4nh</text>
+    <path d="M66 134h8v8h-8zM366 134h8v8h-8zM666 134h8v8h-8zM66 180h8v8h-8zM666 180h8v8h-8zM66 226h8v8h-8zM366 226h8v8h-8zM666 226h8v8h-8z" fill="#f2f3f3" stroke="#c60c30" stroke-width="1.5"/>
+  </g>
+  <text x="70" y="278" font-size="26" fill="#002244">Lập trình C# và .NET<tspan class="caret" fill="#c60c30" dx="4">|</tspan></text>
+</svg>
