@@ -4,6 +4,10 @@
 
 <img width="100%" alt="Tên: Ho47h4nh. Ngành: Quản trị và An ninh mạng. Đang học: C#, WinForms, ADO.NET, MySQL." src="./assets/properties.svg" />
 
+### Quét cổng Ho47h4nh
+
+<img width="100%" alt="Mô phỏng quét cổng ho47h4nh.local: 4 cổng mở là Git, JCLUB, GS25 dùng MySQL và .NET 10. Kết thúc bằng hộp thoại SYSTEM COMPROMISED: Ho47h4nh đã chiếm quyền điều khiển sự chú ý của bạn." src="./assets/port-scan.svg" />
+
 ### Đồ án chính: Quản lý cửa hàng tiện lợi GS25
 
 Ứng dụng desktop viết bằng C# WinForms (.NET 10) và MySQL theo kiến trúc 3 lớp, làm trong nhóm 3 người. Mình phụ trách phần **Hệ thống và Nhân sự**:
@@ -37,3 +41,5 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leminhdung050-w2k/leminhdung050-w2k/output/snake-dark.svg" />
   <img width="100%" alt="Biểu đồ đóng góp với con rắn đang ăn từng ô" src="https://raw.githubusercontent.com/leminhdung050-w2k/leminhdung050-w2k/output/snake.svg" />
 </picture>
+
+<img width="100%" alt="Biểu đồ đóng góp 3D trong một năm qua, kèm tỉ lệ ngôn ngữ và loại hoạt động" src="https://raw.githubusercontent.com/leminhdung050-w2k/leminhdung050-w2k/output/dong-gop-3d.svg" />

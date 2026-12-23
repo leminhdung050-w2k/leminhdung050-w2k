@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "goc.svg",
+  "backgroundColor": "#002244",
+  "foregroundColor": "#f2f3f3",
+  "strongColor": "#f2f3f3",
+  "weakColor": "#9db4dd",
+  "radarColor": "#c60c30",
+  "growingAnimation": true,
+  "contribColors": ["#0b3a75", "#3f6fc4", "#9db4dd", "#f2f3f3", "#c60c30"],
+  "l10n": {
+    "commit": "Commit",
+    "repo": "Repo",
+    "review": "Review",
+    "pullreq": "Pull request",
+    "issue": "Issue",
+    "contrib": "lượt đóng góp"
+  }
+}
