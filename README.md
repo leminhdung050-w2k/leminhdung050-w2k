@@ -8,6 +8,13 @@
 
 <img width="100%" alt="Mô phỏng quét cổng ho47h4nh.local: 4 cổng mở là Git, JCLUB, GS25 dùng MySQL và .NET 10. Kết thúc bằng hộp thoại SYSTEM COMPROMISED: Ho47h4nh đã chiếm quyền điều khiển sự chú ý của bạn." src="./assets/port-scan.svg" />
 
+### Đóng góp mã nguồn mở: Aeri (ytm-rs)
+
+[Aeri](https://github.com/grapedjuice/ytm-rs) là ứng dụng nghe YouTube Music trên máy tính, viết bằng Rust. Mình đã đóng góp:
+
+- Sửa lỗi nhạc bị ngắt quãng khi YouTube dừng luồng phát giữa bài ([#1290](https://github.com/grapedjuice/ytm-rs/pull/1290))
+- Thêm nút chọn quốc gia cho bảng xếp hạng ở trang Explore ([#1283](https://github.com/grapedjuice/ytm-rs/pull/1283), gộp qua [#1299](https://github.com/grapedjuice/ytm-rs/pull/1299))
+
 ### Đồ án chính: Quản lý cửa hàng tiện lợi GS25
 
 Ứng dụng desktop viết bằng C# WinForms (.NET 10) và MySQL theo kiến trúc 3 lớp, làm trong nhóm 3 người. Mình phụ trách phần **Hệ thống và Nhân sự**:
@@ -31,6 +38,7 @@
 
 ![C#](https://img.shields.io/badge/C%23-00338d?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-00338d?style=for-the-badge&logo=dotnet&logoColor=f2f3f3)
+![Rust](https://img.shields.io/badge/Rust-00338d?style=for-the-badge&logo=rust&logoColor=f2f3f3)
 ![MySQL](https://img.shields.io/badge/MySQL-00338d?style=for-the-badge&logo=mysql&logoColor=f2f3f3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-00338d?style=for-the-badge&logo=javascript&logoColor=f2f3f3)
 ![Git](https://img.shields.io/badge/Git-00338d?style=for-the-badge&logo=git&logoColor=f2f3f3)
