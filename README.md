@@ -2,7 +2,7 @@
 
 ### Giới thiệu
 
-<img width="100%" alt="Tên: Ho47h4nh. Ngành: Quản trị và An ninh mạng. Đang học: C#, WinForms, ADO.NET, MySQL." src="./assets/properties.svg" />
+<img width="100%" alt="Tên: Ho47h4nh. Ngành: Quản trị và An ninh mạng. Đang học: C#, C/C++, HTML, CSS, JavaScript, WinForms, ADO.NET, MySQL." src="./assets/properties.svg" />
 
 ### Quét cổng Ho47h4nh
 
