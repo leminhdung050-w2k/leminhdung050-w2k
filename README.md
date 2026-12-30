@@ -1,8 +1,8 @@
-<img width="100%" alt="Xin chào, mình là Ho47h4nh. Lập trình C# và .NET." src="./assets/hero.svg" />
+<img width="100%" alt="Xin chào, mình là Ho47h4nh. Lập trình C#, .NET và Rust." src="./assets/hero.svg" />
 
 ### Giới thiệu
 
-<img width="100%" alt="Tên: Ho47h4nh. Ngành: Quản trị và An ninh mạng. Đang học: C#, C/C++, HTML, CSS, JavaScript, WinForms, ADO.NET, MySQL." src="./assets/properties.svg" />
+<img width="100%" alt="Tên: Ho47h4nh. Ngành: Quản trị và An ninh mạng. Đang học: C#, Rust, C/C++, HTML, CSS, JavaScript, WinForms, ADO.NET, MySQL." src="./assets/properties.svg" />
 
 ### Quét cổng Ho47h4nh
 

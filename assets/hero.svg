@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" role="img" aria-label="Ho47h4nh, lập trình C# và .NET" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" role="img" aria-label="Ho47h4nh, lập trình C#, .NET và Rust" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
   <style>
     /* Kết thúc đúng vị trí gốc: nơi không chạy animation vẫn hiển thị đủ. */
     .label { animation: drop 1.6s cubic-bezier(.2,.8,.2,1) both }
@@ -33,5 +33,5 @@
     <text x="82" y="208" font-size="72" font-weight="800" fill="#00338d" textLength="576" lengthAdjust="spacingAndGlyphs">Ho47h4nh</text>
     <path d="M66 134h8v8h-8zM366 134h8v8h-8zM666 134h8v8h-8zM66 180h8v8h-8zM666 180h8v8h-8zM66 226h8v8h-8zM366 226h8v8h-8zM666 226h8v8h-8z" fill="#f2f3f3" stroke="#c60c30" stroke-width="1.5"/>
   </g>
-  <text x="70" y="278" font-size="26" fill="#002244">Lập trình C# và .NET<tspan class="caret" fill="#c60c30" dx="4">|</tspan></text>
+  <text x="70" y="278" font-size="26" fill="#002244">Lập trình C#, .NET và Rust<tspan class="caret" fill="#c60c30" dx="4">|</tspan></text>
 </svg>
