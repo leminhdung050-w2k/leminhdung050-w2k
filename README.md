@@ -8,12 +8,22 @@
 
 <img width="100%" alt="Mô phỏng quét cổng ho47h4nh.local: 4 cổng mở là Git, JCLUB, GS25 dùng MySQL và .NET 10. Kết thúc bằng hộp thoại SYSTEM COMPROMISED: Ho47h4nh đã chiếm quyền điều khiển sự chú ý của bạn." src="./assets/port-scan.svg" />
 
-### Đóng góp mã nguồn mở: Aeri (ytm-rs)
+### Đóng góp mã nguồn mở: Aeri
 
-[Aeri](https://github.com/grapedjuice/ytm-rs) là ứng dụng nghe YouTube Music trên máy tính, viết bằng Rust. Mình đã đóng góp:
+[Aeri](https://github.com/grapedjuice/aeri) (trước đây là ytm-rs) là ứng dụng nghe YouTube Music trên máy tính, viết bằng Rust. Mình có 7 đóng góp đã được đưa vào dự án.
 
-- Sửa lỗi nhạc bị ngắt quãng khi YouTube dừng luồng phát giữa bài ([#1290](https://github.com/grapedjuice/ytm-rs/pull/1290))
-- Thêm nút chọn quốc gia cho bảng xếp hạng ở trang Explore ([#1283](https://github.com/grapedjuice/ytm-rs/pull/1283), gộp qua [#1299](https://github.com/grapedjuice/ytm-rs/pull/1299))
+**Bảo mật và quyền riêng tư**
+
+- Từ chối cài bản cập nhật không có mã SHA-256 để kiểm tra ([#1317](https://github.com/grapedjuice/aeri/pull/1317))
+- Loại tên tài khoản, nội dung tìm kiếm và đường dẫn thư mục cá nhân khỏi file log ([#1316](https://github.com/grapedjuice/aeri/pull/1316))
+- Chặn người dùng khác trên máy Linux và macOS mở thư mục dữ liệu của ứng dụng ([#1370](https://github.com/grapedjuice/aeri/pull/1370))
+- Giới hạn quyền ghi trong quy trình phát hành và ghim các action theo commit ([#1371](https://github.com/grapedjuice/aeri/pull/1371))
+
+**Phát nhạc và giao diện**
+
+- Sửa lỗi nhạc bị ngắt quãng khi YouTube dừng luồng phát giữa bài ([#1290](https://github.com/grapedjuice/aeri/pull/1290))
+- Giảm việc đọc ổ đĩa và dùng CPU khi mở trang Settings ([#1434](https://github.com/grapedjuice/aeri/pull/1434))
+- Thêm nút chọn quốc gia cho bảng xếp hạng ở trang Explore ([#1283](https://github.com/grapedjuice/aeri/pull/1283), gộp qua [#1299](https://github.com/grapedjuice/aeri/pull/1299))
 
 ### Đồ án chính: Quản lý cửa hàng tiện lợi GS25
 
